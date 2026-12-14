@@ -1,4 +1,4 @@
-// Marvel Rivals Hero Roster — as of November 2026 (Season 11)
+// Marvel Rivals Hero Roster — as of December 2026 (Season 11.5)
 // To add new heroes, simply append to the `heroes` array below.
 
 export type Role = "Vanguard" | "Duelist" | "Strategist";
@@ -22,7 +22,7 @@ export const ROLE_LABELS: Record<Role, string> = {
 };
 
 export const heroes: Hero[] = [
-  // ──────────────────── VANGUARDS (14) ────────────────────
+  // ──────────────────── VANGUARDS (15) ────────────────────
   { id: "bruce-banner",    name: "Bruce Banner",     role: "Vanguard" },
   { id: "captain-america", name: "Captain America",  role: "Vanguard" },
   { id: "doctor-strange",  name: "Doctor Strange",   role: "Vanguard" },
@@ -37,6 +37,7 @@ export const heroes: Hero[] = [
   { id: "rogue",           name: "Rogue",            role: "Vanguard" },
   { id: "devil-dino",      name: "Devil Dino",       role: "Vanguard" },
   { id: "the-hood",        name: "The Hood",         role: "Vanguard" },
+  { id: "dracula",         name: "Dracula",          role: "Vanguard" },
 
   // ──────────────────── DUELISTS (27) ─────────────────────
   { id: "black-panther",   name: "Black Panther",    role: "Duelist" },
